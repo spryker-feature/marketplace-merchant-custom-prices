@@ -9,12 +9,12 @@
         "php": ">=8.2",
         "spryker/price-product": "^4.56.0",
         "spryker/price-product-merchant-relationship": "^1.13.0",
-        "spryker/price-product-merchant-relationship-merchant-portal-gui": "^3.1.0",
-        "spryker/product-merchant-portal-gui": "^5.5.0"
+        "spryker/price-product-merchant-relationship-merchant-portal-gui": "^3.2.0",
+        "spryker/product-merchant-portal-gui": "^5.8.0"
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "202610.x-dev"
+            "dev-master": "202612.x-dev"
         }
     },
     "suggest": {
